@@ -14,3 +14,8 @@
 - My Approach: First, copy the next node's value into the current node using node.val = node.next.val. Then, update the current node's next pointer to node.next.next to skip the next node and delete it from the linked list.
 - Time Complexity: O(1)
 - Space Complexity: O(1)
+
+### 4.Middle of the Linked List(876)
+- My Approach: Initialize two pointers, slow and fast, at the head. Move slow by one step and fast by two steps until fast reaches the end. Finally, return slow, which points to the middle node.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
