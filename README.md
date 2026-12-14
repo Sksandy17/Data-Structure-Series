@@ -4,3 +4,8 @@
 - My Approach: Start from the first node. Check whether the current node's value is equal to the next node's value. If both are equal, skip the next node by changing current.next. Otherwise, move the current pointer to the next node. Repeat until the current node or its next node becomes null.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### 2.Intersection of Two Linked Lists(160)
+- My Approach: Take two pointers starting from both list heads. Move them one step at a time and switch their starting heads whenever they reach null. When both pointers meet, return that node; if there is no intersection, return null.
+- Time Complexity: O(m + n)
+- Space Complexity: O(1)
