@@ -9,3 +9,8 @@
 - My Approach: Take two pointers starting from both list heads. Move them one step at a time and switch their starting heads whenever they reach null. When both pointers meet, return that node; if there is no intersection, return null.
 - Time Complexity: O(m + n)
 - Space Complexity: O(1)
+
+### 3.Delete Node in a Linked List(237)
+- My Approach: First, copy the next node's value into the current node using node.val = node.next.val. Then, update the current node's next pointer to node.next.next to skip the next node and delete it from the linked list.
+- Time Complexity: O(1)
+- Space Complexity: O(1)
