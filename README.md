@@ -24,3 +24,8 @@
 - My Approach: Use two pointers, slow and fast, starting from the head. Move slow one step and fast two steps at a time. If both pointers meet, a cycle exists; if fast or fast.next becomes null, no cycle exists.
 - Time Complexity: O(n)
 - Space Comaplexity: O(1)
+
+### 6.Odd Even Linked List(328)
+- My Approach: Use two pointers, odd and even, to separate nodes based on their positions. Connect odd-positioned nodes together and even-positioned nodes together while maintaining their original order. Finally, connect the last odd node to the head of the even list and return head.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
