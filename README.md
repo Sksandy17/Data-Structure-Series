@@ -19,3 +19,8 @@
 - My Approach: Initialize two pointers, slow and fast, at the head. Move slow by one step and fast by two steps until fast reaches the end. Finally, return slow, which points to the middle node.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### 5.Linked List Cycle(141)
+- My Approach: Use two pointers, slow and fast, starting from the head. Move slow one step and fast two steps at a time. If both pointers meet, a cycle exists; if fast or fast.next becomes null, no cycle exists.
+- Time Complexity: O(n)
+- Space Comaplexity: O(1)
