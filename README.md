@@ -29,3 +29,8 @@
 - My Approach: Use two pointers, odd and even, to separate nodes based on their positions. Connect odd-positioned nodes together and even-positioned nodes together while maintaining their original order. Finally, connect the last odd node to the head of the even list and return head.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### Merge Two Sorted Lists(21)
+- My Approach: Use a dummy node and a temporary pointer to compare the values of both sorted linked lists. Attach the smaller node to the merged list and move its pointer forward; finally, attach the remaining nodes of either list.
+- Time Complexity: O(n + m)
+- Space Complexity: O(1)
