@@ -30,7 +30,12 @@
 - Time Complexity: O(n)
 - Space Complexity: O(1)
 
-### Merge Two Sorted Lists(21)
+### 7.Merge Two Sorted Lists(21)
 - My Approach: Use a dummy node and a temporary pointer to compare the values of both sorted linked lists. Attach the smaller node to the merged list and move its pointer forward; finally, attach the remaining nodes of either list.
 - Time Complexity: O(n + m)
+- Space Complexity: O(1)
+
+### 8.Reverse Linked List II(92)
+- My Approach: Use a dummy node and move the previous pointer to the node just before the left position. Then reverse the sublist between left and right by repeatedly moving the next node to the front of the sublist.
+- Time Complexity: O(n)
 - Space Complexity: O(1)
