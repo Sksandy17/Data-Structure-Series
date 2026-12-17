@@ -1,4 +1,6 @@
-## Data Structure Series
+# Data Structure Series
+
+## Linear(Dynamic) - Linked Lists
 
 ### 1.Remove Duplicates from Sorted List(83)
 - My Approach: Start from the first node. Check whether the current node's value is equal to the next node's value. If both are equal, skip the next node by changing current.next. Otherwise, move the current pointer to the next node. Repeat until the current node or its next node becomes null.
@@ -39,3 +41,11 @@
 - My Approach: Use a dummy node and move the previous pointer to the node just before the left position. Then reverse the sublist between left and right by repeatedly moving the next node to the front of the sublist.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+
+## Linear(Dynamic) - Stack
+
+### 1.Validate Stack Sequences(946)
+- My Approach: Push each element from the pushed[] array into the stack and check whether the top element matches the current popped[] element. If it matches, pop it and continue; finally, if all elements are popped successfully, return true, otherwise return false.
+- Time Complexity: O(n)
+- Space Complexity: O(n)
