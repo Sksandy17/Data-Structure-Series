@@ -51,6 +51,6 @@
 - Space Complexity: O(n)
 
 ### 2.Valid Parenthesis String(678)
-- My Approach: - We use low to track the minimum possible opening brackets. We use high to track the maximum possible opening brackets. For *, we consider all possible choices instead of deciding immediately.
+- My Approach: We use low to track the minimum possible opening brackets. We use high to track the maximum possible opening brackets. For *, we consider all possible choices instead of deciding immediately.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
