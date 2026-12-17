@@ -54,3 +54,8 @@
 - My Approach: We use low to track the minimum possible opening brackets. We use high to track the maximum possible opening brackets. For *, we consider all possible choices instead of deciding immediately.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### 3.Clear Digits(3174)
+- My Approach : Use Stack Simulation with a character array. Push letters into the stack and decrement top whenever a digit appears to remove the previous character.
+- Time Complexity:O(n)
+- Space Complexity: O(n)
